@@ -1,135 +1,130 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=190&color=0:0f6b5c,100:101416&text=Shamal%20Krishna&fontColor=ffffff&fontSize=52&fontAlignY=36&desc=MyKoala%20%C2%B7%20Sydney&descAlignY=58&descSize=18" alt="Shamal Krishna, MyKoala, Sydney" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=190&color=0:0f6b5c,100:101416&text=Sam%20Krishna&fontColor=ffffff&fontSize=52&fontAlignY=36&desc=I%20build%20apps%2C%20games%20and%20AI%20agent%20tooling%20%C2%B7%20MyKoala%2C%20Sydney&descAlignY=58&descSize=16" alt="Sam Krishna. I build apps, games and AI agent tooling. MyKoala, Sydney." width="100%"/>
 
-<a href="https://mykoala.com.au"><img src="https://readme-typing-svg.demolab.com?font=Instrument+Sans&weight=600&size=22&duration=3200&pause=900&color=5CC7B2&center=true&vCenter=true&width=640&lines=I+build+apps%2C+websites+and+useful+systems.;Two+apps+live+on+the+App+Store.;An+AI+agent+team+running+across+two+Macs.;Open+to+software+engineering+and+AI+roles.;From+Fiji+to+Australia%2C+learning+by+building." alt="I build apps, websites and useful systems. Two apps live on the App Store. An AI agent team running across two Macs."/></a>
+**Sam Krishna · I build apps, games and AI agent tooling · MyKoala, Sydney**
 
 <p>
   <a href="https://mykoala.com.au"><img src="https://img.shields.io/badge/mykoala.com.au-0f6b5c?style=for-the-badge&logo=googlechrome&logoColor=white" alt="mykoala.com.au"/></a>
-  <a href="https://www.linkedin.com/in/shamal-krishna"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="https://youtube.com/@gptaltman"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/></a>
-  <a href="https://x.com/SHAMALKRISHNA"><img src="https://img.shields.io/badge/@SHAMALKRISHNA-101416?style=for-the-badge&logo=x&logoColor=white" alt="X @SHAMALKRISHNA"/></a>
-  <a href="mailto:sam@mykoala.com.au"><img src="https://img.shields.io/badge/sam@mykoala.com.au-18201e?style=for-the-badge&logo=maildotru&logoColor=white" alt="Email sam@mykoala.com.au"/></a>
+  <a href="https://whatsapp.com/channel/0029VbC3OH9GpLHL5BeGwC2X"><img src="https://img.shields.io/badge/WhatsApp_channel-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp channel"/></a>
+  <a href="https://x.com/SHAMALKRISHNA"><img src="https://img.shields.io/badge/X-101416?style=for-the-badge&logo=x&logoColor=white" alt="X @SHAMALKRISHNA"/></a>
+  <a href="https://www.linkedin.com/in/shamal-krishna/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 </p>
-
-<img src="https://komarev.com/ghpvc/?username=SHAMALKRISHNA&color=0f6b5c&style=flat-square" alt="Profile views"/>
+<p>
+  <a href="https://www.instagram.com/shamalkrishna.myk/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Instagram"/></a>
+  <a href="https://www.threads.com/@shamalkrishna.myk"><img src="https://img.shields.io/badge/Threads-000000?style=flat-square&logo=threads&logoColor=white" alt="Threads"/></a>
+  <a href="https://www.tiktok.com/@shamalkrishna.myk"><img src="https://img.shields.io/badge/TikTok-000000?style=flat-square&logo=tiktok&logoColor=white" alt="TikTok"/></a>
+  <a href="https://www.youtube.com/@gptaltman"><img src="https://img.shields.io/badge/YouTube-FF0000?style=flat-square&logo=youtube&logoColor=white" alt="YouTube"/></a>
+  <a href="https://www.facebook.com/Shamalkrishna1303"><img src="https://img.shields.io/badge/Facebook-1877F2?style=flat-square&logo=facebook&logoColor=white" alt="Facebook"/></a>
+</p>
 
 </div>
 
-## About me
+## About
 
-I'm Sam, a self-taught developer in Sydney. I came to software from customs, logistics and running a cleaning
-business, so I build for the work people actually have to get done: the booking, the quote, the invoice, the
+I'm Sam, a self-taught builder in Sydney. I came to software from customs, logistics and running a cleaning
+business, so I build for the work people actually have to get done: the quote, the booking, the invoice, the
 reminder at prayer time, the phone you meant to put down.
 
-Hafsah and I run **[MyKoala](https://mykoala.com.au)**, our AI consulting agency in Sydney. We find where work
-gets stuck, then build the automation, website or software that fixes it.
+My wife and I run **[MyKoala](https://mykoala.com.au)**, an AI and software studio in Sydney, and
+**[Clean Up Bros](https://www.cleanupbros.com.au/)**, our commercial cleaning business.
 
-We also run **[Clean Up Bros](https://www.cleanupbros.com.au/)**, our commercial cleaning business. The work
-of quoting, scheduling and proving jobs there shaped CleanOS.
-
-💼 **Open to** software engineering, AI/ML and full-stack roles. If your team ships real products with AI in the
-loop, let's talk.
-
-## Live on the App Store
+## What we've built
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
 ### 🕌 Falah: Prayer Times & Quran
-Tools for everyday Muslim life: prayer times, Quran, and a screen lock that holds you to salah.
+Prayer times, Quran and a screen lock that holds you to salah. Live on the App Store.
 
 <a href="https://apps.apple.com/au/app/falah-prayer-times-quran/id6766587095"><img src="https://img.shields.io/badge/App_Store-Download-0D96F6?style=flat-square&logo=appstore&logoColor=white" alt="Download Falah on the App Store"/></a>
-<img src="https://img.shields.io/badge/Expo-React_Native-000020?style=flat-square&logo=expo&logoColor=white" alt="Expo, React Native"/>
+<a href="https://falahapp.pro"><img src="https://img.shields.io/badge/falahapp.pro-0f6b5c?style=flat-square" alt="falahapp.pro"/></a>
 
 </td>
 <td width="50%" valign="top">
 
 ### ⏸️ Take a Break: Blocker & Alarm
-A little more intention around screen time. Native Swift, built on Apple's Screen Time APIs.
+A screen-time blocker in native Swift, built on Apple's Screen Time APIs. Live on the App Store.
 
 <a href="https://apps.apple.com/au/app/take-a-break-blocker-alarm/id6787751354"><img src="https://img.shields.io/badge/App_Store-Download-0D96F6?style=flat-square&logo=appstore&logoColor=white" alt="Download Take a Break on the App Store"/></a>
-<img src="https://img.shields.io/badge/Swift-SwiftUI-F05138?style=flat-square&logo=swift&logoColor=white" alt="Swift, SwiftUI"/>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🎙️ Mercurius
+Native Mac dictation. Open source under MIT.
+
+<a href="https://mercurius.mykoala.com.au"><img src="https://img.shields.io/badge/mercurius.mykoala.com.au-101416?style=flat-square" alt="mercurius.mykoala.com.au"/></a>
+<a href="https://github.com/MYK-MYKOALA-AI/Mercurius"><img src="https://img.shields.io/badge/Source-MYK--MYKOALA--AI%2FMercurius-181717?style=flat-square&logo=github" alt="Mercurius source on GitHub"/></a>
+
+</td>
+<td width="50%" valign="top">
+
+### 🧽 CleanOS
+Operations software for cleaning businesses: enquiries, quotes, bookings, job proof and invoices in one place.
+
+<a href="https://cleanos.mykoala.com.au"><img src="https://img.shields.io/badge/cleanos.mykoala.com.au-0f6b5c?style=flat-square" alt="cleanos.mykoala.com.au"/></a>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🧹 Clean Up Bros
+Our commercial cleaning business in Sydney. Running it is where CleanOS came from.
+
+<a href="https://www.cleanupbros.com.au/"><img src="https://img.shields.io/badge/cleanupbros.com.au-0f6b5c?style=flat-square" alt="cleanupbros.com.au"/></a>
+
+</td>
+<td width="50%" valign="top">
+
+### 🎮 Ratings War
+Our first game: an open-town driving crime comedy, built in Unity. In development.
 
 </td>
 </tr>
 </table>
 
-## Products and game projects
-
-| | Project | What it is |
-|---|---|---|
-| 🧽 | **CleanOS** | Operations software for cleaning businesses. Connects enquiries, quotes, bookings, job proof and invoices. In development. |
-| 📊 | **AI Price Watch** | Live tracker of AI model prices and routing changes. [pricewatch.mykoala.com.au ↗](https://pricewatch.mykoala.com.au) |
-| 🚕 | **Lako Ride and Lako Drive** | Separate SwiftUI apps for riders and drivers in Fiji, backed by Supabase. In pilot preparation. |
-| 🎓 | **Pathway AI** | AI study-abroad advisor for Australia: advisor chat, university matching and SOP writing. In development. |
-| 🎙️ | **Mercurius** | Native Mac dictation, previously known as CursusVox. In development. |
-| 🎮 | **Ratings War** | Our game project. Level 1 is in development. |
-
-I also run **Hype Busters**, a YouTube channel where I test AI tools and share what they can do in practice.
-
-## Meet Koda, my agent team
-
-The part I'm proudest of isn't an app. It's how the apps get built.
-
-**Koda** is the operator that runs my two Macs: a MacBook Air as home base and a Mac mini that does the builds,
-simulators and overnight jobs, joined over Tailscale. Koda plans the work, routes it to the right model, and
-keeps the record of what happened and why. Nothing merges on one model's word:
-
-- **Independent review.** Every change goes through reviewers from a different model family than the one that
-  wrote it, running read-only, until the verdict is a clean pass.
-- **Evidence over claims.** A change ships with before-and-after proof and the exact commands that verified it.
-- **Shared memory.** A lessons file every agent reads, so a fix learned once stays learned.
-- **Recall.** A search index over every agent session, commit and lesson across both Macs (70,000+ records).
-  Secrets are redacted before anything is stored, and a small model pulls out each error, its cause and its fix.
-  So when an agent hits a problem, its first move is asking whether we've solved it before.
-- **Guard rails.** Monthly spend caps on paid models, no secrets in code or logs, and a disk sweep that keeps
-  both machines clean.
-
-Koda and the agents have their own GitHub account, **[@KODA-MYK](https://github.com/KODA-MYK)**, for
-experiments, work in progress and CI runs. Finished, tested work moves here.
+**Also building:** **Miki & Me**, a communication app for young kids and their parents · **PureFlow Pilates**, a
+personalised Pilates app · **Falah TV**, a kids' Islamic songs channel. On the bench for now: **Lako Ride & Drive**,
+rider and driver apps for Fiji, and **Pathway AI**, a study-abroad advisor.
 
 ## Work for clients
 
-Through MyKoala, I build websites, automations and custom software for small businesses. Client projects include
-**Ashika**, a fashion-rental storefront, and **Homsha**, a Sydney custom home builder's website. Earlier work
-includes an NDIS provider's admin portal. See the [selected work](https://mykoala.com.au/work).
+Through MyKoala we build websites, apps and automations for small businesses, from fashion rental to home building.
+Client projects stay private here.
+
+## How we build
+
+The apps get built by an agent team I run across a Mac mini and a MacBook Air. **Koda** is the operator: it plans
+the work, routes it to the right model and keeps the record of what happened and why.
+
+- **Independent review.** Every change is checked read-only by models from a different family than the one that
+  wrote it, until the verdict is a clean pass.
+- **Evidence over claims.** A change ships with the commands and output that prove it works.
+- **Shared memory.** One lessons file every agent reads, and **Recall**, a search index over every agent session,
+  commit and lesson, so a fix learned once stays learned.
+- **Our own tools.** BugHunt OS hunts bugs and security issues in our code, and our own agent bots run on top of
+  T3 Code.
+
+The agents have their own GitHub account, [@KODA-MYK](https://github.com/KODA-MYK), for experiments and work in
+progress. Finished, tested work moves here.
 
 ## Tools I reach for
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,react,nextjs,swift,python,supabase,vercel,cloudflare,tailwind,nodejs,git,apple&perline=12" alt="TypeScript, React, Next.js, Swift, Python, Supabase, Vercel, Cloudflare, Tailwind, Node.js, Git, Apple"/>
+  <img src="https://skillicons.dev/icons?i=ts,react,nextjs,swift,python,supabase,vercel,cloudflare,tailwind,nodejs,unity,git&perline=12" alt="TypeScript, React, Next.js, Swift, Python, Supabase, Vercel, Cloudflare, Tailwind, Node.js, Unity, Git"/>
 </p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white" alt="Expo"/>
-  <img src="https://img.shields.io/badge/Convex-EE342F?style=flat-square&logoColor=white" alt="Convex"/>
-  <img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white" alt="n8n"/>
-  <img src="https://img.shields.io/badge/OpenRouter-6566F1?style=flat-square&logoColor=white" alt="OpenRouter"/>
-  <img src="https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=anthropic&logoColor=white" alt="Claude Code"/>
-  <img src="https://img.shields.io/badge/Tailscale-242424?style=flat-square&logo=tailscale&logoColor=white" alt="Tailscale"/>
-  <img src="https://img.shields.io/badge/SQLite_FTS5-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite FTS5"/>
-</p>
-
-## Background & education
-
-- **Certificate in Computing**, NZPTC Lautoka, Fiji (2010)
-- **Natabua High School**, Lautoka — Year 13 (2014)
-- Customs / logistics at Basic Industries, Fiji (2018–2023); some diploma units in customs (not completed)
-- Current: CPR (HLTAID009) and First Aid certificates
-- Self-taught in AI and software since ~2026, learning by shipping: two App Store apps (Falah, Take a Break), CleanOS, and [AI Price Watch](https://pricewatch.mykoala.com.au)
-
-## Let's build something
-
-Got a website, a product or a workflow that eats your week, or a role on a team that ships? Reach me at
-**[sam@mykoala.com.au](mailto:sam@mykoala.com.au)**, on [LinkedIn](https://www.linkedin.com/in/shamal-krishna), or
-through [mykoala.com.au](https://mykoala.com.au/#contact).
 
 <div align="center">
 
+Got a website, a product or a workflow that eats your week? Start at **[mykoala.com.au](https://mykoala.com.au)**.
+
 <img src="https://capsule-render.vercel.app/api?type=waving&height=110&section=footer&color=0:101416,100:0f6b5c" alt="" width="100%"/>
 
-<sub>Designed in Australia. Built around you. 🐨</sub>
+<sub>Built in Sydney. 🐨</sub>
 
 </div>
