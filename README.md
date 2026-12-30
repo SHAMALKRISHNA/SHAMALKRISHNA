@@ -7,7 +7,7 @@
 <p>
   <a href="https://mykoala.com.au"><img src="https://img.shields.io/badge/mykoala.com.au-0f6b5c?style=for-the-badge&logo=googlechrome&logoColor=white" alt="mykoala.com.au"/></a>
   <a href="https://whatsapp.com/channel/0029VbC3OH9GpLHL5BeGwC2X"><img src="https://img.shields.io/badge/WhatsApp_channel-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp channel"/></a>
-  <a href="https://x.com/SHAMALKRISHNA"><img src="https://img.shields.io/badge/X-101416?style=for-the-badge&logo=x&logoColor=white" alt="X @SHAMALKRISHNA"/></a>
+  <a href="https://x.com/GPTALTMAN"><img src="https://img.shields.io/badge/X-101416?style=for-the-badge&logo=x&logoColor=white" alt="X @GPTALTMAN"/></a>
   <a href="https://www.linkedin.com/in/shamal-krishna/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 </p>
 <p>
